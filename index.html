@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <!-- Este enlace parece ser necesario par google icons, despues tengo que revisar que es -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <title>Document</title>
+</head>
+
+<body>
+
+    <header> <!--HEADER-->
+        <nav class="contenedor__nav"> <!-- Sección de navegación -->
+            <h1 class="nav__title">Mi sitio web</h1>
+            <!--Navegación desktop-->
+            <ul class="nav__list"> <!-- Lista desordenada -->
+                <li><a class="nav__link" href="#"><span class="material-symbols-outlined">home</span>  <!--A cada uno  de los elementos de la lista le agregamos iconos encontrados en google icon -->
+                    Inicio</a></li>
+                <li><a class="nav__link" href="#"><span class="material-symbols-outlined">group</span>
+                    Sobre nosotros</a></li>
+                <li><a class="nav__link" href="#"><span class="material-symbols-outlined">home_repair_service</span>
+                    Servicios</a></li>
+                <li><a class="nav__link" href="#"><span class="material-symbols-outlined">mail</span>
+                    Contacto</a></li>    
+            </ul>
+               <!--Navegación mobile-->
+               <div class="nav__toggleMobile">
+                <span class="material-symbols-outlined">menu</span>
+               </div>
+        </nav>
+    </header>
+    
+    <!--MAIN-->
+    <main>
+        <section class="main__banner">
+            <h2 class="banner__title">Bienvenidos a nuestro sitio web</h2>
+            <p class="banner__description">Explora nuestros servicios y descubre como podemos ayudarte</p>
+            <button class="banner__button"><a>Descubrir más</a></button>
+        </section>
+
+        <section class="caracteristicas__section">
+            <h2 class="caracteristicas__title">Nuestras características</h2>
+            <div class="caracteristicas__container__articles">
+                <article class="caracteristicas__card">
+                    <h3>Calidad</h3>
+                    <p>Ofrecemos productos y servicios de la mas alta calidad</p>
+                </article>
+                <article class="caracteristicas__card">
+                    <h3>Innovacion</h3>
+                    <p>Estamos siempre a la vanguardia, creando soluciones únicas y adaptadas a las necesidades del futuro.</p>
+                </article>
+                <article class="caracteristicas__card">
+                    <h3>Soporte</h3>
+                    <p>Nuestro equipo está listo para ayudarte en todo momento, garantizando una atención rápida y eficiente.</p>
+                </article>
+                <article class="caracteristicas__card">
+                    <h3>Disponibilidad</h3>
+                    <p>Nuestros servicios están operativos las 24 horas del día, los 7 días de la semana, para que puedas acceder a ellos cuando más los necesites.</p>
+                </article>
+                <article class="caracteristicas__card">
+                    <h3>Sostenibilidad</h3>
+                    <p>Nos comprometemos a operar de manera responsable, minimizando nuestro impacto ambiental y promoviendo el bienestar social.</p>
+                </article>
+                <article class="caracteristicas__card">
+                    <h3>Personalizacion</h3>
+                    <p>Creamos experiencias a medida para cada cliente, ajustando nuestros servicios y productos a tus requerimientos específicos.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!--FOOTER-->
+    <footer>
+        <p class="footer__description"> &copy; 2025 Mi sitio web. Todos los derechos reservados.</p>
+    </footer>
+</body>
+
+</html>
